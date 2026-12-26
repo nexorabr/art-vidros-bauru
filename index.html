@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Art Vidros - Vidraçaria em Bauru</title>
+<meta name="description" content="Box, guarda-corpo, sacada e fechamento de vidro em Bauru. Peça seu orçamento no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@500;700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#0c0f12;--fume:#161b20;--aco:#aab4bc;--ceu:#62b4ff;--azul:#12507f;--papel:#eef1f3;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Onest,sans-serif;background:var(--papel);color:var(--ink);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rethink Sans',sans-serif;line-height:1.02;letter-spacing:-.02em}
+.w{padding:72px var(--m);max-width:1200px;margin:auto}
+.esc{background:var(--ink);color:#fff}
+.rot{font:700 13px 'Rethink Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:14px}
+.esc .rot{color:var(--ceu)}
+h2{font-size:clamp(34px,6vw,56px);font-weight:800;margin-bottom:28px}
+.btn{display:inline-block;padding:17px 26px;background:var(--ceu);color:var(--ink);font:700 17px 'Rethink Sans';text-decoration:none;border-radius:4px}
+.btn.l{background:var(--ink);color:#fff}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}.pic .pic{height:100%}.sv>.pic>.pic img{aspect-ratio:auto}
+/* topo */
+.topo{display:grid;grid-template-columns:minmax(0,1fr);background:var(--ink);color:#fff}
+.topo .pic{aspect-ratio:4/3;order:-1}
+.topo .tx{padding:36px var(--m) 52px}
+.topo h1{font-size:clamp(40px,10.5vw,76px);font-weight:800;margin:12px 0 18px}
+.topo h1 em{font-style:normal;color:var(--ceu)}
+.topo p{color:#c4ccd2;max-width:520px;margin-bottom:26px}
+.sel{font:700 13px 'Rethink Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--aco)}
+.faixa{background:var(--ceu);color:var(--ink);display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:center;align-items:baseline;padding:22px var(--m);font:700 18px 'Rethink Sans'}
+.faixa b{font-size:40px;font-weight:800}
+/* serviços */
+.sv{display:grid;gap:18px;margin-bottom:56px;grid-template-columns:minmax(0,1fr)}
+.sv .pic{aspect-ratio:4/3.4}
+.sv h3{font-size:34px;font-weight:800;margin:6px 0 10px}
+.sv .n{font:800 15px 'Rethink Sans';color:var(--azul)}
+.sv p{color:#3c4750}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal .pic{aspect-ratio:1}.gal .pic:nth-child(1),.gal .pic:nth-child(6){grid-column:1/-1;aspect-ratio:4/3}
+/* passos */
+.ps{display:grid;gap:0;grid-template-columns:minmax(0,1fr)}
+.ps div{border-top:2px solid #2c353d;padding:28px 0}
+.ps b{font:800 64px 'Rethink Sans';color:var(--ceu);display:block;line-height:1}
+.ps h3{font-size:28px;margin:10px 0 8px}.ps p{color:#c4ccd2}
+/* frase */
+.fr{background:var(--azul);color:#fff}
+.fr p{font:800 clamp(30px,6vw,52px)/1.08 'Rethink Sans';letter-spacing:-.02em}
+/* avaliações */
+.av{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.av blockquote{background:#fff;padding:28px 24px;border-left:6px solid var(--azul)}
+.av .e{color:var(--azul);letter-spacing:.2em;font-size:18px}
+.av p{font-size:19px;margin:10px 0 14px}.av cite{font-style:normal;font-weight:600;color:#3c4750;font-size:15px}
+/* pedido */
+.pd{background:var(--fume);color:#fff}
+form[data-pedido]{display:grid;gap:18px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px}
+legend{font:700 22px 'Rethink Sans';margin-bottom:12px}
+fieldset label{display:block;padding:16px 18px;border:1.5px solid #3a454e;border-radius:4px;cursor:pointer}
+fieldset label:has(input[type=checkbox]:checked){background:var(--ceu);color:var(--ink);border-color:var(--ceu);font-weight:600}
+label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+fieldset input{margin-right:10px;accent-color:var(--ink)}
+form>label{font-weight:600}
+form input[type=text]{width:100%;padding:16px;font:inherit;border:1.5px solid #3a454e;background:var(--ink);color:#fff;border-radius:4px}
+[data-msg]{color:#c4ccd2;font-size:15px;padding:14px;background:var(--ink);border-radius:4px}
+/* dúvidas */
+details{border-top:2px solid var(--ink);padding:22px 0}details:last-child{border-bottom:2px solid var(--ink)}
+summary{font:700 22px 'Rethink Sans';cursor:pointer}details p{margin-top:12px;color:#3c4750}
+/* horário */
+.hr{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hr table{width:100%;border-collapse:collapse}.hr td{padding:12px 0;border-bottom:1px solid #2c353d}.hr td:last-child{text-align:right;color:var(--ceu);font-weight:600}
+.hr address{font-style:normal;font-size:20px;margin-bottom:22px}
+footer{background:#07090b;color:var(--aco);padding:28px var(--m) 100px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:820px){
+ :root{--m:48px}
+ .topo{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}
+ .topo .pic{aspect-ratio:auto;order:2}.topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 48px}
+ .sv{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
+ .sv:nth-child(even) .pic{order:2}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .pic:nth-child(1),.gal .pic:nth-child(6){grid-column:span 1;aspect-ratio:1}
+ .ps,.av{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.ps div{border-top:2px solid #2c353d}
+ .hr{grid-template-columns:1fr 1fr}.fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="topo">
+ <div class="pic"><img src="img/c0a.jpg" width="700" height="420" alt="Fechamento de vidro de área gourmet com perfis pretos"></div>
+ <div class="tx">
+  <div class="sel" data-abre="0">Vidraçaria em Bauru</div>
+  <h1 data-abre="1">Vidro bem <em>instalado</em>, do box à sacada.</h1>
+  <p data-abre="2">Box, guarda-corpo, fechamento de varanda e de área externa. Atendemos em Bauru. Mande a foto do local no WhatsApp e peça seu orçamento.</p>
+  <div data-abre="3" data-cta-topo><a class="btn" data-btn href="https://wa.me/5514981283829?text=Oi%2C%20Art%20Vidros!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+ </div>
+</header>
+<div class="faixa"><b>4,9</b><span>nota no Google</span><span>146 avaliações de clientes</span></div>
+
+<section class="w"><div class="rot">Serviços</div><h2>O que a Art Vidros instala</h2>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/c5a.jpg" width="700" height="900" alt="Box de vidro com perfil preto em banheiro de mármore" loading="lazy"></div></div><div><span class="n">01</span><h3>Box de banheiro</h3><p>Box de vidro com perfil preto, sob medida para o seu banheiro. Beatriz, cliente, contou que a instalação do box ficou ótima.</p></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/c2a.jpg" width="500" height="600" alt="Guarda-corpo de vidro em escada" loading="lazy"></div></div><div><span class="n">02</span><h3>Guarda-corpo de vidro</h3><p>Vidro com corrimão de aço na escada, para dar segurança sem fechar a visão da casa.</p></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/c1a.jpg" width="1000" height="900" alt="Sacada com guarda-corpo de vidro e estrutura preta" loading="lazy"></div></div><div><span class="n">03</span><h3>Sacada e varanda</h3><p>Fechamento de sacada em vidro com estrutura preta, para ver a rua e proteger o espaço.</p></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/c3a.jpg" width="800" height="500" alt="Área externa fechada com vidro de correr" loading="lazy"></div></div><div><span class="n">04</span><h3>Fechamento de áreas</h3><p>Varandas e áreas externas fechadas com vidro e portas de correr.</p></div></div>
+ <div class="sv"><div class="pic" data-entra="foto"><div class="pic"><img src="img/full0.jpg" width="705" height="550" alt="Fechamento de vidro em área de lazer com bancada" loading="lazy"></div></div><div><span class="n">05</span><h3>Áreas de lazer e gourmet</h3><p>Vidro de piso a teto abrindo a área de lazer, com perfil preto fino.</p></div></div>
+</section>
+
+<section class="esc"><div class="w"><div class="rot">Trabalhos feitos</div><h2>Instalações da Art Vidros</h2>
+ <div class="gal">
+  <div class="pic"><img src="img/full1.jpg" width="1400" height="1400" alt="Sacada com guarda-corpo de vidro" loading="lazy"></div>
+  <div class="pic"><img src="img/c0b.jpg" width="520" height="520" alt="Banquetas em frente ao vidro da área gourmet" loading="lazy"></div>
+  <div class="pic"><img src="img/c4a.jpg" width="720" height="700" alt="Painel fixado na lateral da casa" loading="lazy"></div>
+  <div class="pic"><img src="img/c5b.jpg" width="1080" height="600" alt="Box de vidro e nicho no banheiro" loading="lazy"></div>
+  <div class="pic"><img src="img/full2.jpg" width="798" height="604" alt="Escada com vidro e corrimão de aço" loading="lazy"></div>
+  <div class="pic"><img src="img/full3.jpg" width="1156" height="867" alt="Área externa fechada com vidro" loading="lazy"></div>
+ </div></div></section>
+
+<section class="esc" style="border-top:1px solid #2c353d"><div class="w"><div class="rot">Como funciona</div><h2>Três passos até o orçamento</h2>
+ <div class="ps"><div><b>1</b><h3>Mande a foto</h3><p>Mande no WhatsApp uma foto do local e o que você precisa.</p></div><div><b>2</b><h3>Receba o orçamento</h3><p>A Art Vidros responde com o orçamento do serviço.</p></div><div><b>3</b><h3>Instalação</h3><p>Combinado, é só agendar o dia da instalação.</p></div></div></div></section>
+
+<section class="fr"><div class="w"><p data-palavras>Vidro que fecha, protege e deixa a casa mais bonita. Peça seu orçamento pelo WhatsApp.</p></div></section>
+
+<section class="w"><div class="rot">Avaliações</div><h2>Quem deu 5 estrelas</h2>
+ <div class="av">
+  <blockquote><div class="e">★★★★★</div><p>Serviço excelente, super rápido para responder as mensagens e super rápido na instalação e que pra mim é um diferencial eles tem flexibilidade para horário! Super indico a todos !</p><cite>Marcel L. no Google</cite></blockquote>
+  <blockquote><div class="e">★★★★★</div><p>Serviço impecável, atencioso no atendimento, instalação do box ficou ótima.</p><cite>Beatriz R. no Google</cite></blockquote>
+  <blockquote><div class="e">★★★★★</div><p>Excelente atendimento, melhor custo orçado. Materiais e instalações impecáveis. Pontualidade em todos os momentos. Indico de olhos fechados!</p><cite>Fernanda P. no Google</cite></blockquote>
+ </div></section>
+
+<section class="pd"><div class="w"><div class="rot" style="color:var(--ceu)">Orçamento</div><h2>Monte o pedido de orçamento</h2>
+ <form data-pedido="5514981283829" data-oi="Oi, Art Vidros! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>O que você precisa?</legend>
+   <label><input type="checkbox" value="box de banheiro" checked>Box de banheiro</label>
+   <label><input type="checkbox" value="guarda-corpo de vidro">Guarda-corpo de vidro</label>
+   <label><input type="checkbox" value="sacada ou varanda">Sacada ou varanda</label>
+   <label><input type="checkbox" value="fechamento de área">Fechamento de área</label>
+   <label><input type="checkbox" value="vidro para escada">Vidro para escada</label>
+  </fieldset>
+  <label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Santa Edwirges, box de 1,20 m">
+  <p data-msg aria-live="polite">Oi, Art Vidros! Vim pelo site e quero pedir um orçamento.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5514981283829" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section class="w"><div class="rot">Dúvidas</div><h2>Perguntas comuns</h2>
+ <details><summary>Onde vocês atendem?</summary><p>A Art Vidros fica em Bauru, no bairro Santa Edwirges. Para saber se atendem o seu endereço, pergunte no WhatsApp.</p></details>
+ <details><summary>Como peço um orçamento?</summary><p>Pelo botão do WhatsApp: mande uma foto do local, o bairro e o que você precisa.</p></details>
+ <details><summary>Quanto custa?</summary><p>O valor depende do serviço e da medida. Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 8h às 18h. Sábado, das 8h às 12h. Domingo fechado.</p></details>
+ <details><summary>Dá para ir até a loja?</summary><p>O endereço é Alameda Acrópole, 7-17, Santa Edwirges, Bauru. Chame no WhatsApp antes.</p></details>
+</section>
+
+<section class="esc"><div class="w hr"><div><div class="rot">Horário e endereço</div><h2>Art Vidros</h2><address>Alameda Acrópole, 7-17<br>Santa Edwirges, Bauru - SP<br>17067-540</address><a class="btn" data-btn href="https://wa.me/5514981283829" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <table><tr><td>Segunda a sexta</td><td>08:00 - 18:00</td></tr><tr><td>Sábado</td><td>08:00 - 12:00</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div></section>
+<footer>Art Vidros, vidraçaria em Bauru - SP</footer>
+<a class="btn fixo" data-btn href="https://wa.me/5514981283829?text=Oi%2C%20Art%20Vidros!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.querySelector('.fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
